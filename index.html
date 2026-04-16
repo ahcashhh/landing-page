@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Launchpad</title>
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="shell">
+    <section class="hero" aria-labelledby="page-title">
+      <div class="hero__image" aria-hidden="true"></div>
+      <div class="hero__shade" aria-hidden="true"></div>
+
+      <nav class="nav" aria-label="Primary">
+        <a class="logo" href="#page-title" aria-label="Contact Launchpad home">
+          <span class="logo__pulse"></span>
+          Contact Launchpad
+        </a>
+        <a class="nav__link" href="#contact">Start a Project</a>
+      </nav>
+
+      <div class="hero__content">
+        <p class="eyebrow">Fast replies. Sharp work. Zero static.</p>
+        <h1 id="page-title">Tell me what you need. I will make the next move clear.</h1>
+        <p class="hero__copy">
+          Drop the details below and your message is packaged into a ready-to-send email with the exact project context.
+        </p>
+      </div>
+
+      <a class="scroll-cue" href="#contact" aria-label="Jump to contact form">
+        <span></span>
+      </a>
+    </section>
+
+    <section class="contact-zone" id="contact" aria-labelledby="contact-title">
+      <div class="motion-track" aria-hidden="true">
+        <span>Strategy</span>
+        <span>Launch</span>
+        <span>Design</span>
+        <span>Growth</span>
+        <span>Automation</span>
+        <span>Support</span>
+        <span>Strategy</span>
+        <span>Launch</span>
+        <span>Design</span>
+        <span>Growth</span>
+        <span>Automation</span>
+        <span>Support</span>
+      </div>
+
+      <div class="contact-layout">
+        <div class="contact-intro reveal">
+          <p class="eyebrow">Contact</p>
+          <h2 id="contact-title">Bring the messy idea. I will bring the momentum.</h2>
+          <p>
+            A clean message beats a long thread. Add the essentials and send it straight from your mail app.
+          </p>
+          <div class="signal-list" aria-label="Response highlights">
+            <span>24h target reply</span>
+            <span>Clear next steps</span>
+            <span>No spam</span>
+          </div>
+        </div>
+
+        <form class="contact-form reveal" id="contactForm">
+          <div class="field">
+            <label for="name">Name</label>
+            <input id="name" name="name" type="text" autocomplete="name" placeholder="Akkash Aruldas" required>
+          </div>
+
+          <div class="field">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required>
+          </div>
+
+          <div class="field">
+            <label for="business">Business</label>
+            <input id="business" name="business" type="text" autocomplete="organization" placeholder="Your company">
+          </div>
+
+          <div class="field">
+            <label for="budget">Budget</label>
+            <select id="budget" name="budget" required>
+              <option value="" selected disabled>Choose a range</option>
+              <option>$500 - $1,000</option>
+              <option>$1,000 - $3,000</option>
+              <option>$3,000 - $7,500</option>
+              <option>$7,500+</option>
+            </select>
+          </div>
+
+          <div class="field field--wide">
+            <label for="message">What should happen next?</label>
+            <textarea id="message" name="message" rows="6" placeholder="Tell me about the goal, timeline, and anything that has to be perfect." required></textarea>
+          </div>
+
+          <button class="submit-button" type="submit">
+            <span>Build My Email</span>
+            <span class="button-orbit" aria-hidden="true"></span>
+          </button>
+
+          <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
